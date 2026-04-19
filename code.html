@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SolvexCloud | Latin American Engineering PaaS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#0b1326",
+                        "surface-container-highest": "#2d3449",
+                        "on-surface": "#dae2fd",
+                        "on-background": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "inverse-on-surface": "#283044",
+                        "tertiary-fixed": "#fbe273",
+                        "surface-container-high": "#222a3d",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#211b00",
+                        "on-error": "#690005",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed-dim": "#38debb",
+                        "surface-container-lowest": "#060e20",
+                        "on-tertiary-fixed-variant": "#534600",
+                        "surface-variant": "#2d3449",
+                        "secondary-fixed-dim": "#b9c7e4",
+                        "on-tertiary-container": "#756400",
+                        "tertiary-fixed-dim": "#dec65a",
+                        "on-primary": "#00382d",
+                        "on-secondary-fixed": "#0d1c32",
+                        "on-primary-fixed-variant": "#005142",
+                        "error": "#ffb4ab",
+                        "on-secondary": "#233148",
+                        "inverse-surface": "#dae2fd",
+                        "on-primary-container": "#00725e",
+                        "on-secondary-fixed-variant": "#39475f",
+                        "on-surface-variant": "#bacac3",
+                        "secondary": "#b9c7e4",
+                        "primary": "#ffffff",
+                        "primary-container": "#5ffbd6",
+                        "surface-container": "#171f33",
+                        "on-secondary-container": "#abb9d6",
+                        "on-primary-fixed": "#002019",
+                        "secondary-fixed": "#d6e3ff",
+                        "tertiary-container": "#fbe273",
+                        "inverse-primary": "#006b58",
+                        "surface-dim": "#0b1326",
+                        "tertiary": "#ffffff",
+                        "surface-tint": "#38debb",
+                        "secondary-container": "#3c4962",
+                        "primary-fixed": "#5ffbd6",
+                        "on-tertiary": "#393000",
+                        "surface": "#0b1326",
+                        "error-container": "#93000a",
+                        "outline": "#85948e",
+                        "outline-variant": "#3c4a45"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0b1326; color: #dae2fd; }
+        .glass-panel { background: rgba(45, 52, 73, 0.4); backdrop-filter: blur(12px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 16px; width: 16px; border-radius: 50%; background: #38debb; cursor: pointer; margin-top: -6px; }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: #2d3449; border-radius: 2px; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased overflow-x-hidden">
+<!-- TopNavBar Component -->
+<header class="sticky top-0 w-full z-50 bg-slate-950/60 backdrop-blur-md shadow-none">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-xl font-black text-teal-400 tracking-tighter uppercase">SolvexCloud</span>
+<div class="hidden md:flex gap-8 items-center font-['Inter'] tracking-[-0.02em] font-medium">
+<a class="text-teal-400 font-bold border-b-2 border-teal-400 pb-1" href="#">Products</a>
+<a class="text-slate-300 hover:text-teal-300 transition-colors duration-200" href="#">Infrastructure</a>
+<a class="text-slate-300 hover:text-teal-300 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-300 hover:text-teal-300 transition-colors duration-200" href="#">LATAM Region</a>
+</div>
+</div>
+<div class="flex gap-4 items-center">
+<button class="text-slate-300 font-medium hover:text-teal-300 transition-colors duration-200 active:scale-95 transition-transform">Login</button>
+<button class="bg-primary-container text-on-primary-fixed px-6 py-2 rounded font-bold hover:brightness-110 active:scale-95 transition-all">Start Trial</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center justify-center px-8 py-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background"></div>
+<img alt="Tech Background" class="w-full h-full object-cover opacity-20 grayscale brightness-50" data-alt="abstract visualization of global data network with glowing blue connection points and tech grid lines in deep space style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwooMAduooGFOB6aNcXiUCXXqwUM1t4TQ6kYP18mMfm_n7fKmmXB_dqO2zEEsmCVeOoDW2Q12cP214mZPzD3eHZD8HjnRiXBCNYOCQOL18dA8Y2V2s6b78itn5ymeJY3mFmRu3IpgAwJuQ6FLHzmN7tYg5FEnPqxEr7EXSmXZPHNc1fDLcJd29rTpmrHr2dWFOvBUGdWebc3PzF4icb0h7vcRxSW3eXzCaGamh_fUyxxVOoGf0sUiNCx2qRtSETwxnVVpZn5bPTgw"/>
+</div>
+<div class="relative z-10 max-w-5xl text-center space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary-fixed-dim/30 bg-primary-fixed-dim/10 text-primary-fixed-dim text-xs font-bold tracking-widest uppercase">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-fixed-dim"></span>
+</span>
+                    Lima Edge Node: Active
+                </div>
+<h1 class="text-5xl md:text-7xl font-black text-primary tracking-tight leading-none">
+                    Next-Gen PaaS for <br/> <span class="text-primary-fixed-dim">Latin America</span>
+</h1>
+<p class="text-on-surface-variant text-xl max-w-2xl mx-auto font-medium">
+                    Enterprise-grade infrastructure optimized for local low-latency requirements. Scale your engineering from Santiago to Lima.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center pt-8">
+<button class="bg-primary-fixed-dim text-on-primary-fixed px-10 py-4 rounded font-black text-lg shadow-[0_0_40px_rgba(56,222,187,0.3)] hover:shadow-[0_0_60px_rgba(56,222,187,0.5)] transition-all">Deploy Now</button>
+<button class="border border-outline px-10 py-4 rounded font-bold text-on-surface hover:bg-surface-container-highest transition-colors">Documentation</button>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="py-12 border-y border-white/5 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8">
+<p class="text-center text-on-surface-variant text-sm font-bold tracking-widest uppercase mb-10 opacity-60">Trusted by LatAm Industry Leaders</p>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-12 items-center justify-items-center opacity-40 grayscale contrast-125">
+<span class="text-2xl font-black tracking-tighter">COOLBOX</span>
+<span class="text-2xl font-black tracking-tighter">OECHSLE</span>
+<span class="text-2xl font-black tracking-tighter">INTERCORP</span>
+<span class="text-2xl font-black tracking-tighter">ALICORP</span>
+<span class="text-2xl font-black tracking-tighter">BCP</span>
+<span class="text-2xl font-black tracking-tighter">PROMART</span>
+</div>
+</div>
+</section>
+<!-- Infrastructure 4-Block Detail -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group p-8 bg-surface-container border border-outline-variant hover:border-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6" data-icon="dns">dns</span>
+<h3 class="text-2xl font-bold mb-4">Bare Metal Clusters</h3>
+<p class="text-on-surface-variant">Single-tenant performance for massive workloads. Direct access to hardware resources with zero virtualization overhead.</p>
+</div>
+<div class="group p-8 bg-surface-container border border-outline-variant hover:border-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6" data-icon="terminal">terminal</span>
+<h3 class="text-2xl font-bold mb-4">Kubernetes Managed</h3>
+<p class="text-on-surface-variant">Production-ready K8s clusters deployed in minutes. Auto-scaling, healing, and monitoring out of the box.</p>
+</div>
+<div class="group p-8 bg-surface-container border border-outline-variant hover:border-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6" data-icon="security">security</span>
+<h3 class="text-2xl font-bold mb-4">DDoS Protection</h3>
+<p class="text-on-surface-variant">Advanced mitigation at the edge. Protect your application from L3/L4/L7 attacks without increasing latency.</p>
+</div>
+<div class="group p-8 bg-surface-container border border-outline-variant hover:border-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6" data-icon="database">database</span>
+<h3 class="text-2xl font-bold mb-4">Object Storage</h3>
+<p class="text-on-surface-variant">S3-compatible storage with massive throughput. Redundant across multiple regional zones for high availability.</p>
+</div>
+</div>
+</section>
+<!-- Pricing Cards -->
+<section class="py-24 bg-surface-container-low px-8">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<h2 class="text-4xl font-black mb-4">Straightforward Pricing</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Scalable plans built for every stage of development.</p>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Plan 1 -->
+<div class="p-8 bg-surface-container border border-outline-variant rounded-lg flex flex-col">
+<h4 class="font-bold text-lg mb-2">Dev Instance</h4>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black">$29</span>
+<span class="text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 2 vCPU Cores</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 4GB RAM</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 80GB NVMe</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 1TB Transfer</li>
+</ul>
+<button class="w-full border border-primary-fixed-dim text-primary-fixed-dim py-3 font-bold hover:bg-primary-fixed-dim/10 transition-colors">Select Plan</button>
+</div>
+<!-- Plan 2 -->
+<div class="p-8 bg-surface-container-highest border-2 border-primary-fixed-dim rounded-lg flex flex-col relative scale-105">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-fixed-dim text-on-primary-fixed text-xs font-black px-4 py-1 uppercase tracking-widest rounded-full">Most Popular</div>
+<h4 class="font-bold text-lg mb-2">Business Scale</h4>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black">$89</span>
+<span class="text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 8 vCPU Cores</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 16GB RAM</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 256GB NVMe</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 5TB Transfer</li>
+</ul>
+<button class="w-full bg-primary-fixed-dim text-on-primary-fixed py-3 font-bold hover:brightness-110 shadow-lg transition-all">Deploy Scaler</button>
+</div>
+<!-- Plan 3 -->
+<div class="p-8 bg-surface-container border border-outline-variant rounded-lg flex flex-col">
+<h4 class="font-bold text-lg mb-2">Enterprise</h4>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black">$249</span>
+<span class="text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 32 vCPU Cores</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 64GB RAM</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> 1TB NVMe</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm" data-icon="check">check</span> Unlimited Transfer</li>
+</ul>
+<button class="w-full border border-primary-fixed-dim text-primary-fixed-dim py-3 font-bold hover:bg-primary-fixed-dim/10 transition-colors">Contact Sales</button>
+</div>
+</div>
+</section>
+<!-- Cost Calculator Section -->
+<section class="py-24 px-8 bg-background relative overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12">
+<h2 class="text-4xl font-black text-primary mb-2">Calcula tu infraestructura a medida</h2>
+<p class="text-on-surface-variant">Configuración personalizada para necesidades específicas de alto rendimiento.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Calculator Inputs -->
+<div class="lg:col-span-2 space-y-8 bg-surface-container p-10 border border-outline-variant rounded-lg">
+<!-- OS Selection -->
+<div class="space-y-4">
+<label class="block text-sm font-bold uppercase tracking-widest text-on-surface-variant">Sistema Operativo</label>
+<div class="flex gap-4">
+<label class="flex-1 cursor-pointer group">
+<input checked="" class="hidden peer" name="os" type="radio"/>
+<div class="p-4 border border-outline-variant peer-checked:border-primary-fixed-dim peer-checked:bg-primary-fixed-dim/10 bg-surface-container-high transition-all flex items-center gap-3">
+<span class="material-symbols-outlined group-peer-checked:text-primary-fixed-dim" data-icon="terminal">terminal</span>
+<span class="font-bold">Linux (Ubuntu/CentOS)</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer group">
+<input class="hidden peer" name="os" type="radio"/>
+<div class="p-4 border border-outline-variant peer-checked:border-primary-fixed-dim peer-checked:bg-primary-fixed-dim/10 bg-surface-container-high transition-all flex items-center gap-3">
+<span class="material-symbols-outlined group-peer-checked:text-primary-fixed-dim" data-icon="window">window</span>
+<span class="font-bold">Windows Server</span>
+</div>
+</label>
+</div>
+</div>
+<!-- RAM Selector -->
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<label class="block text-sm font-bold uppercase tracking-widest text-on-surface-variant">Memoria RAM</label>
+<span class="text-primary-fixed-dim font-black text-2xl">8GB</span>
+</div>
+<div class="grid grid-cols-5 gap-2">
+<button class="py-3 px-4 border border-outline-variant hover:border-primary-fixed-dim bg-surface-container-high font-bold transition-all">1GB</button>
+<button class="py-3 px-4 border border-outline-variant hover:border-primary-fixed-dim bg-surface-container-high font-bold transition-all">2GB</button>
+<button class="py-3 px-4 border border-outline-variant hover:border-primary-fixed-dim bg-surface-container-high font-bold transition-all">4GB</button>
+<button class="py-3 px-4 border border-primary-fixed-dim bg-primary-fixed-dim text-on-primary-fixed font-black transition-all">8GB</button>
+<button class="py-3 px-4 border border-outline-variant hover:border-primary-fixed-dim bg-surface-container-high font-bold transition-all">16GB</button>
+</div>
+</div>
+<!-- Processor Slider -->
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<label class="block text-sm font-bold uppercase tracking-widest text-on-surface-variant">Procesador / Cores</label>
+<span class="text-primary-fixed-dim font-black text-2xl">4 Cores</span>
+</div>
+<div class="px-2">
+<input class="w-full appearance-none h-1 bg-surface-container-highest rounded-full outline-none transition-all" max="16" min="1" type="range" value="4"/>
+<div class="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold">
+<span>1 CORE</span>
+<span>4 CORES</span>
+<span>8 CORES</span>
+<span>16 CORES</span>
+</div>
+</div>
+</div>
+<!-- Storage Slider -->
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<label class="block text-sm font-bold uppercase tracking-widest text-on-surface-variant">SSD NVMe Storage</label>
+<span class="text-primary-fixed-dim font-black text-2xl">60GB</span>
+</div>
+<div class="px-2">
+<input class="w-full appearance-none h-1 bg-surface-container-highest rounded-full outline-none transition-all" max="1000" min="10" type="range" value="60"/>
+<div class="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold">
+<span>10GB</span>
+<span>250GB</span>
+<span>500GB</span>
+<span>1000GB</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pricing Summary Sidebar -->
+<div class="bg-surface-container-high p-8 border border-primary-fixed-dim/20 rounded-lg flex flex-col">
+<h3 class="text-xl font-black mb-8 pb-4 border-b border-outline-variant">Resumen de Costos</h3>
+<div class="space-y-6 flex-grow">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">SO: Linux v2</span>
+<span class="font-bold">$0.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">8GB DDR4 RAM</span>
+<span class="font-bold">$16.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">4x vCPU Cores</span>
+<span class="font-bold">$20.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">60GB NVMe Disk</span>
+<span class="font-bold">$12.00</span>
+</div>
+<div class="pt-6 border-t border-outline-variant flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">Respaldo Diario</span>
+<span class="text-primary-fixed-dim font-bold">Incluido</span>
+</div>
+</div>
+<div class="mt-12 space-y-6">
+<div class="flex justify-between items-end">
+<span class="font-bold text-on-surface">Total Mensual</span>
+<div class="text-right">
+<span class="block text-xs font-bold text-primary-fixed-dim uppercase tracking-tighter">S/ IGV</span>
+<span class="text-4xl font-black text-primary">$48.00</span>
+</div>
+</div>
+<button class="w-full bg-primary-fixed-dim text-on-primary-fixed py-5 rounded font-black text-lg shadow-[0_10px_20px_rgba(56,222,187,0.2)] hover:shadow-[0_15px_30px_rgba(56,222,187,0.3)] hover:-translate-y-1 transition-all">
+                                Contratar Ahora
+                            </button>
+<p class="text-center text-[10px] text-on-surface-variant uppercase font-bold tracking-widest opacity-60">Instalación instantánea en Lima Node</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="py-24 px-8 max-w-5xl mx-auto">
+<div class="relative p-12 bg-surface-container border-l-4 border-primary-fixed-dim">
+<span class="material-symbols-outlined text-6xl text-primary-fixed-dim/20 absolute top-8 left-8" data-icon="format_quote" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="relative z-10">
+<p class="text-2xl font-medium mb-8 leading-relaxed italic">
+                        "SolvexCloud has transformed our regional infrastructure strategy. The latency reduction for our Lima and Santiago nodes was immediate, and their Spanish-speaking engineering support is unparalleled in the industry."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="CTO Profile" data-alt="portrait of a professional male tech executive with a confident expression in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF_cGiDE1e3orXKB1MsoqHGvym3uErQcwPNRo0JCq1_Gq5U2YaTVGcxR6xdFfyFfor3bFQxYYJNig1T5CeQ5CNK-a5gSl-IK6r9wbXyAWPiSE2_fgC9VwS6wtl5PYdIaGyM-NBrqHO1BwsWpYGs4lkJHhJcjmmjGSzWlAGvHBhkjvXSEMygQk02PpgqadOUtmUVW3_LFwjMUdKGv04sjUpkBgCu38iBkN5SjlOGrV-F0STjVZtCvZDIavybvp7uYo_LbYREBAUnx0"/>
+</div>
+<div>
+<h5 class="font-black text-primary">Andrés Villalobos</h5>
+<p class="text-xs text-on-surface-variant font-bold uppercase tracking-wider">CTO, Intercorp Financial Group</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Final Section -->
+<section class="py-24 px-8 border-t border-white/5 bg-surface-container-lowest overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-6">
+<h2 class="text-4xl md:text-5xl font-black text-primary leading-tight">Empieza a escalar <br/>en LatAm hoy mismo.</h2>
+<p class="text-on-surface-variant text-lg">Únete a cientos de empresas peruanas y regionales que confían en nuestra ingeniería de alta disponibilidad.</p>
+<div class="flex gap-4">
+<button class="bg-primary-fixed-dim text-on-primary-fixed px-8 py-4 rounded font-black hover:brightness-110 transition-all">Crear Cuenta Gratis</button>
+<button class="text-on-surface font-bold px-8 py-4 flex items-center gap-2 hover:text-primary-fixed-dim transition-colors">Ver Mapa de Nodos <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="aspect-video bg-surface-container-high rounded border border-outline-variant overflow-hidden group">
+<img alt="Datacenter" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="interior of a high-tech data center with glowing server racks and complex cabling in a cool blue and teal lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcY2_BfkcfNJT9j8IyaB41BV0h8yj5gOckWx276ZW_8i7F15xHb_QyYlsBncIQ91KyMhV_hBvQaXORktx8Wls6mipmVbtfLMRr6vgWCtwb0TI_l0a7C4pAnF0WZ-FKaINWw0jbnjircHu-OIY-h9j_uSrWuvuBt2rRjjYzZC3MfLzdlhXRuxeWHZN8aQ4LtVXPL7NQ_VjktbmdxnDsd-QOKy4H3xyveKSDiX9FQPskbvmkZvqIURZec8lSz9EUEiweABziLF9yVfs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary-fixed-dim animate-pulse"></span>
+<span class="text-xs font-black uppercase tracking-widest text-primary">Lima Edge Hub</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full pt-16 pb-8 px-8 bg-slate-900 font-['Inter'] text-sm tracking-tight border-t border-white/5">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 max-w-7xl mx-auto mb-16">
+<div class="col-span-2 md:col-span-1 space-y-6">
+<span class="text-lg font-bold text-teal-400">SolvexCloud</span>
+<p class="text-slate-500 leading-relaxed">
+                    Engineering reliable infrastructure for the growing Latin American digital economy. Built in Peru, scaled for the world.
+                </p>
+</div>
+<div class="space-y-4">
+<h6 class="text-white font-bold uppercase tracking-widest text-xs">Network Hubs</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">Lima Edge</a></li>
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">Santiago Node</a></li>
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">São Paulo Hub</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="text-white font-bold uppercase tracking-widest text-xs">Platform</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">SLA Status</a></li>
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">AES-256 Security</a></li>
+<li><a class="text-slate-500 hover:text-teal-400 underline underline-offset-4" href="#">Spanish Support</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="text-white font-bold uppercase tracking-widest text-xs">Connect</h6>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:text-teal-400 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-teal-400 cursor-pointer" data-icon="hub">hub</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-teal-400 cursor-pointer" data-icon="terminal">terminal</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-slate-500 text-xs">© 2024 SolvexCloud PaaS. Latin American Engineering.</span>
+<div class="flex gap-8 text-xs font-bold text-slate-500">
+<a class="hover:text-teal-400" href="#">Privacy Policy</a>
+<a class="hover:text-teal-400" href="#">Terms of Service</a>
+<a class="hover:text-teal-400" href="#">Compliance</a>
+</div>
+</div>
+</footer>
+</body></html>
